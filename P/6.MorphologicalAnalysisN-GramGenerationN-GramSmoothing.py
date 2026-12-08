@@ -22,12 +22,12 @@ for b in bigrams:
   print(b)
 
 # N-Gram Smoothing (Add-1 / Laplace Count)
-vocab_size = len(set(tokens))
+unique_vocab_size = len(set(tokens))
 pair = ("nlp", "love")  # Not in tokens (raw count = 0)
 
 count = bigrams.count(pair)
 smoothed_count = count + 1
-smoothed_prob = smoothed_count / (tokens.count(pair[0]) + vocab_size)
+smoothed_prob = smoothed_count / (tokens.count(pair[0]) + unique_vocab_size)
 
 print("\n3. Smoothing for", pair)
 print("Raw Count:", count)

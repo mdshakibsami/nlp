@@ -1,11 +1,12 @@
-import nltk
+from nltk import pos_tag
 from nltk.tokenize import word_tokenize
 
 sentence = "Cats run fast in the garden."
 tokens = word_tokenize(sentence)
 
 # Full sentence
-pos_tags = nltk.pos_tag(tokens)
+pos_tags = pos_tag(tokens)
+print(pos_tags)
 
 print("POS Tags for sentence:")
 for word, tag in pos_tags:
